@@ -106,7 +106,7 @@ update attività
 ```
 
 
-**MODIFICA INCONTRO **
+**MODIFICA INCONTRO**
 ```sql
 update incontro 
 	set tipo=( ), data=( ), luogo=( )
