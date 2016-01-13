@@ -5,8 +5,10 @@
 ## 2 Start
 1. Avvia mariaDB e carica il file polimarchert3.0.sql
 
-source /home/Nicola/Scrivania/polimarchert3.0.sql [Linux-MacOSX]
-source C:\Users\Nicols\Desktop\polimarchert3.0    [Microsoft Windows]
+>es.
+>source /home/Nicola/Scrivania/polimarchert3.0.sql [Linux-MacOSX]
+
+>source C:\Users\Nicols\Desktop\polimarchert3.0    [Microsoft Windows]
 
 ## 3 Enjoy
 
